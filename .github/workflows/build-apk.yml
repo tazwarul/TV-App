@@ -1,4 +1,8 @@
-workflow_dispatch:
+```yaml
+name: Build DekheFelo TV APK
+
+on:
+  workflow_dispatch:
 
 jobs:
   build:
@@ -31,3 +35,4 @@ jobs:
           name: DekheFelo-TV-APK
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+```
